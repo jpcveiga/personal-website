@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Professional Personal Website</title>
   <!-- All styles live in a separate CSS file. -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <!-- ===== Header and navigation ===== -->
@@ -13,10 +13,17 @@
     <div class="container header-inner">
       <a class="brand" href="#top">Portfolio</a>
 
-      <!-- This button is only shown on small screens (see style.css). -->
-      <button class="menu-button" id="menuButton" aria-label="Toggle menu" aria-expanded="false">
-        ☰
-      </button>
+      <div class="header-actions">
+        <!-- Switches between light and dark mode. -->
+        <button class="theme-button" id="themeButton" aria-label="Toggle dark mode" aria-pressed="false">
+          🌙 Dark mode
+        </button>
+
+        <!-- This button is only shown on small screens (see style.css). -->
+        <button class="menu-button" id="menuButton" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
 
       <nav class="site-nav" id="siteNav" aria-label="Main navigation">
         <a href="#about">About</a>
@@ -99,6 +106,6 @@
   </footer>
 
   <!-- JavaScript is loaded at the end so the HTML elements already exist. -->
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

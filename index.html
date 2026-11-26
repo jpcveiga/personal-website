@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Professional Personal Website</title>
+  <!-- All styles live in a separate CSS file. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Header and navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Portfolio</a>
+
+      <!-- This button is only shown on small screens (see style.css). -->
+      <button class="menu-button" id="menuButton" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== Hero section ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1>Building clean, useful websites.</h1>
+        <p class="hero-intro">Hi, I'm João Pedro.</p>
+        <p class="hero-text">
+          A simple personal portfolio made with plain HTML, CSS, and JavaScript.
+          Use this page as a starting point and replace the sample text with your own work.
+        </p>
+        <a class="button" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <!-- ===== About section ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I am a student who is trying to learn how to code and test my skills.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Skills section ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive layouts</li>
+          <li>Accessibility basics</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Experience section ===== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience</h2>
+        <p>
+          Add a short summary of the kind of work you have done or the projects you have practised.
+          This is a placeholder so the page has four clear sections for the navigation menu.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Projects section ===== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>A short description of what this project does and what you learned from it.</p>
+          </article>
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>Another example project. Add your own details here when you have something to show.</p>
+          </article>
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>A third placeholder card to show how projects can be arranged in a grid.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple button that scrolls back to the top of the page. -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript is loaded at the end so the HTML elements already exist. -->
+  <script src="script.js"></script>
+</body>
+</html>

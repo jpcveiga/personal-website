@@ -194,6 +194,11 @@ h2 {
   border-radius: 8px;
 }
 
+/* Smaller size for the club crest. */
+.team-image {
+  width: 140px;
+}
+
 /* ===== Back to top button ===== */
 .back-to-top {
   position: fixed;

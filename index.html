@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Professional Personal Website</title>
   <!-- All styles live in a separate CSS file. -->
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <!-- ===== Header and navigation ===== -->
@@ -29,6 +29,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#interests">Interests</a>
+        <a href="#chess">Chess</a>
         <a href="#projects">Projects</a>
       </nav>
     </div>
@@ -81,14 +82,44 @@
       </div>
     </section>
 
+    <!-- ===== Chess section ===== -->
+    <section id="chess" class="section section-alt">
+      <div class="container">
+        <h2>Chess</h2>
+        <p>
+          I enjoy chess because every move is a small decision, and it helps me practise
+          patience and problem solving.
+        </p>
+        <ul class="skills-list">
+          <li>Openings</li>
+        </ul>
+        <h3>Italian Opening</h3>
+        <img class="opening-image" src="italian-opening.png" alt="Italian Opening chess position">
+        <p>
+          The Italian Game begins with 1.e4 e5 2.Nf3 Nc6 3.Bc4. It develops pieces quickly
+          and aims the bishop at f7, a weak square near Black's king. That's my favorite
+          opening as White.
+        </p>
+
+        <h3>Scandinavian Defense</h3>
+        <img class="opening-image" src="scandinavian-defense.png" alt="Scandinavian Defense chess position">
+        <p>
+          The Scandinavian Defense starts with 1.e4 d5. It challenges White's center immediately
+          and often develops Black's queen early. That's my favorite opening as Black.
+        </p>
+
+        <p><a href="https://www.chess.com/home">Play chess online</a></p>
+      </div>
+    </section>
+
     <!-- ===== Projects section ===== -->
-    <section id="projects" class="section section-alt">
+    <section id="projects" class="section">
       <div class="container">
         <h2>Projects</h2>
         <div class="projects-grid">
           <article class="card">
             <h3><a href="https://jpcveiga.github.io/index.html">First Project</a></h3>
-            <p>Html page about me</p>
+            <p>A first HTML page with a short introduction, a list of favourite songs, and a chess link.</p>
           </article>
         </div>
       </div>
@@ -105,6 +136,6 @@
   </footer>
 
   <!-- JavaScript is loaded at the end so the HTML elements already exist. -->
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

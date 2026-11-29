@@ -181,6 +181,19 @@ h2 {
   text-decoration: underline;
 }
 
+.section a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.opening-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid rgba(31, 41, 55, 0.15);
+  border-radius: 8px;
+}
+
 /* ===== Back to top button ===== */
 .back-to-top {
   position: fixed;
@@ -232,13 +245,18 @@ body.dark-mode .site-footer {
 }
 
 body.dark-mode .site-nav a:hover,
-body.dark-mode .card h3 a:hover {
+body.dark-mode .card h3 a:hover,
+body.dark-mode .section a:hover {
   color: #93c5fd;
 }
 
 body.dark-mode .theme-button {
   background: #111827;
   color: #f9fafb;
+  border-color: #374151;
+}
+
+body.dark-mode .opening-image {
   border-color: #374151;
 }
 
